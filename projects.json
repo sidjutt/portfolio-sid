@@ -1,0 +1,161 @@
+[
+ {
+  "n": "Dua Jeweller’s USA",
+  "c": "UI/UX Design",
+  "ic": "gem",
+  "u": "https://www.figma.com/design/aUIixsD2oL5ZDHcAY2HKBq/Dua-Jeweller-s-webeite-design-USA-?node-id=0-1&p=f&t=XgwDjhi3rqwbijmX-0",
+  "d": "Website design for a jewellery brand in the USA, with an elegant storefront experience and a clear path from browsing to buying.",
+  "t": [
+   "Figma",
+   "Web Design",
+   "UI/UX"
+  ],
+  "home": 1
+ },
+ {
+  "n": "Fusebay Website Design",
+  "c": "UI/UX Design",
+  "ic": "globe",
+  "u": "https://www.figma.com/design/PYcSW9qG9MBVhSSIUxcQJX/Fusebay-Website-Design?node-id=0-1&p=f&t=E4bDJ9su6Luejzyk-0",
+  "d": "Website design for Fusebay with a clean layout, clear messaging and a flow that guides visitors to act.",
+  "t": [
+   "Figma",
+   "Web Design",
+   "UI/UX"
+  ],
+  "home": 1
+ },
+ {
+  "n": "Exquisite Website Design",
+  "c": "UI/UX Design",
+  "ic": "globe",
+  "u": "https://www.figma.com/design/yhpZhWoHBXtNwbc7Arg9gp/Exquiste-Website-Design?t=E4bDJ9su6Luejzyk-0",
+  "d": "Website design for Exquisite Technology, built on a clear structure and confident, modern visuals.",
+  "t": [
+   "Figma",
+   "Web Design",
+   "UI/UX"
+  ],
+  "home": 1
+ },
+ {
+  "n": "INXGO Website Design",
+  "c": "UI/UX Design",
+  "ic": "globe",
+  "u": "https://www.figma.com/design/DaDDenz3SuODdl8sfzXGDs/INXGO-Website-Design?node-id=0-1&p=f&t=Cvaj82kNojFPr0Rz-0",
+  "d": "A modern website design for INXGO with a bold visual identity and easy navigation.",
+  "t": [
+   "Figma",
+   "Web Design",
+   "UI/UX"
+  ],
+  "home": 1
+ },
+ {
+  "n": "SportHub",
+  "c": "Frontend",
+  "ic": "slash",
+  "u": "projects.html",
+  "d": "A modern sports community platform with dynamic content, live updates and a fully responsive interface.",
+  "t": [
+   "React",
+   "TypeScript",
+   "Tailwind",
+   "Responsive"
+  ],
+  "home": 1
+ },
+ {
+  "n": "EduLearn LMS",
+  "c": "Frontend",
+  "ic": "slash",
+  "u": "projects.html",
+  "d": "A learning management platform with course browsing, progress tracking and a clean student dashboard.",
+  "t": [
+   "React",
+   "TypeScript",
+   "Tailwind",
+   "Dashboard"
+  ],
+  "home": 1
+ },
+ {
+  "n": "Company Dashboard UI",
+  "c": "UI/UX Design",
+  "ic": "palette",
+  "u": "https://www.figma.com/design/S9zQrBfS7YiU0XkUz4kih1/Dashboard-UI-for-company?node-id=2016-2&t=Cvaj82kNojFPr0Rz-0",
+  "d": "A company dashboard that turns complex data into clear, easy-to-scan screens.",
+  "t": [
+   "Figma",
+   "Dashboard",
+   "Data UI"
+  ],
+  "home": 0
+ },
+ {
+  "n": "Furniture Website Design",
+  "c": "UI/UX Design",
+  "ic": "globe",
+  "u": "https://www.figma.com/design/BaTPzFUnIf1q9NKLMYDC7y/Furtniure-Website-Design-?node-id=0-1&p=f&t=TiKmfP2FxNRMjf5s-0",
+  "d": "A website design for a furniture brand, focused on easy product browsing and a smooth checkout.",
+  "t": [
+   "Figma",
+   "E-commerce",
+   "UI/UX"
+  ],
+  "home": 0
+ },
+ {
+  "n": "Wurki Website Design",
+  "c": "UI/UX Design",
+  "ic": "globe",
+  "u": "https://www.figma.com/design/Bel0pRdtlXYHokXGUf5Len/Wurki---Anew-Website?node-id=0-1&p=f&t=dHVIQKwwdMcxKGFR-0",
+  "d": "A fresh website design for Wurki, with a friendly look and a simple, clear layout.",
+  "t": [
+   "Figma",
+   "Web Design",
+   "UI/UX"
+  ],
+  "home": 0
+ },
+ {
+  "n": "Trippinfo: Dashboard, Wireframes, Prototype & UI Library",
+  "c": "UI/UX Design",
+  "ic": "palette",
+  "u": "https://www.figma.com/design/Ds95SpGaKTZbKgzW3QtcOz/Dashboard---Wireframes--Prototype--UI-Library?node-id=0-1&p=f&t=dHVIQKwwdMcxKGFR-0",
+  "d": "A complete product design for Trippinfo: dashboard screens, wireframes, an interactive prototype and a reusable UI library.",
+  "t": [
+   "Figma",
+   "Wireframes",
+   "Prototype",
+   "UI Library"
+  ],
+  "home": 0
+ },
+ {
+  "n": "Untitled Design (name needed)",
+  "c": "UI/UX Design",
+  "ic": "globe",
+  "u": "https://www.figma.com/design/vpSS5eaB5cP1hVVRs46uQd/Untitled?node-id=0-1&p=f&t=xnlFgAWNQLjzVNhO-0",
+  "d": "Sample description: add the real project details here.",
+  "t": [
+   "Figma",
+   "UI/UX"
+  ],
+  "home": 0,
+  "needs_name": true
+ },
+ {
+  "n": "Untitled Prototype (name needed)",
+  "c": "UI/UX Design",
+  "ic": "globe",
+  "u": "https://www.figma.com/proto/JY3IUCbkMGO4gRHk3tMncH/Untitled?node-id=0-1",
+  "d": "Sample description: an interactive Figma prototype. Add the real project details here.",
+  "t": [
+   "Figma",
+   "Prototype"
+  ],
+  "home": 0,
+  "needs_name": true
+ }
+]
